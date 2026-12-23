@@ -402,15 +402,26 @@ const PROJECTS = [
     "client": "Chef Naomi",
     "thumbnail": "assets/images/Fliers/Onyx Ihotu new flier.webp",
     "cover": "assets/images/Fliers/Onyx Ihotu new flier.webp",
-    "gallery": [],
+    "gallery": [
+      "assets/images/Fliers/Onyx-Ihotu/onyx-tom-brown-packaging-mockup.webp",
+      "assets/images/Fliers/Onyx-Ihotu/onyx-soya-mix-packaging-mockup.webp",
+      "assets/images/Fliers/Onyx-Ihotu/onyx-peanut-burger-packaging-mockup.webp",
+      "assets/images/Fliers/Onyx-Ihotu/onyx-tom-brown-label-front.webp",
+      "assets/images/Fliers/Onyx-Ihotu/onyx-tom-brown-label-back.webp",
+      "assets/images/Fliers/Onyx-Ihotu/onyx-soya-mix-label-front.webp",
+      "assets/images/Fliers/Onyx-Ihotu/onyx-soya-mix-label-back.webp",
+      "assets/images/Fliers/Onyx-Ihotu/onyx-peanut-burger-label-front.webp",
+      "assets/images/Fliers/Onyx-Ihotu/onyx-peanut-burger-label-back.webp"
+    ],
     "tags": [
       "Food",
       "Catering",
+      "Packaging",
       "Social"
     ],
     "featured": false,
     "caseStudy": {
-      "overview": "Flier design for Onyx-Ihotu Integrated Services.",
+      "overview": "Flier and packaging label design for Onyx-Ihotu Integrated Services — front and back labels for Tom Brown, Soya Mix and Peanut Burger, shown as packaging mockups.",
       "deliverables": [
         "Food",
         "Products",
