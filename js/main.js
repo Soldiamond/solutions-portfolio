@@ -295,22 +295,10 @@
       const name    = String(data.get('name')    || '').trim();
       const email   = String(data.get('email')   || '').trim();
       const message = String(data.get('message') || '').trim();
-      const to      = designer.email || '';
-
-      if (!to) {
-        setStatus('No contact email is configured in content.js.', 'error');
-        return;
-      }
-
-      // Build a clean mailto: subject + body. encodeURIComponent on each part
-      // so newlines and specials survive the trip through the OS handler.
-      const subject = encodeURIComponent(`Portfolio enquiry from ${name}`);
-      const body    = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
-      const href    = `mailto:${to}?subject=${subject}&body=${body}`;
-
-      // Navigate without unloading the SPA layout.
-      window.location.href = href;
-      setStatus('Opening your mail client…', 'success');
+      // Open WhatsApp with the enquiry pre-filled; visitor just taps send.
+      const text = encodeURIComponent(`Hi Solution, I'm ${name} (${email}).\n\n${message}`);
+      window.open(`https://wa.me/2347037983995?text=${text}`, '_blank', 'noopener');
+      setStatus('Opening WhatsApp…', 'success');
     });
   };
 
