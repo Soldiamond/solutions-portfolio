@@ -88,7 +88,7 @@ const PROJECTS = [
       "Packaging",
       "Art Direction"
     ],
-    "featured": false,
+    "featured": true,
     "caseStudy": {
       "overview": "The Bridge Community Church is not just like any other community church, rather one that goes beyond the normal church service, but also welcome you as you are, while helping you grow and feeling more connected.",
       "challenge": "The bridge community church didn't want to be seen as other community church, they wanted the brand to represent community at first glance, even before the service",
@@ -141,7 +141,7 @@ const PROJECTS = [
       "Cosmetics",
       "Logo"
     ],
-    "featured": false,
+    "featured": true,
     "caseStudy": {
       "overview": "Brand identity and packaging design for Rosée Cosmetics, rolled out across tote, towel and product mockups.",
       "deliverables": [
@@ -168,7 +168,7 @@ const PROJECTS = [
       "Logomark",
       "FinTech"
     ],
-    "featured": false,
+    "featured": true,
     "caseStudy": {
       "overview": "Logo and campaign flier design for EasyPay.",
       "deliverables": [
