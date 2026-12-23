@@ -254,7 +254,7 @@
 
     // Initial announcement so the count is read when the section first
     // becomes visible.
-    updateStatus(cards.length);
+    updateStatus(cards.filter(({ project }) => project.category === 'social').length);
   };
 
   // Public API. Exposed so main.js can hand us the social projects and its
