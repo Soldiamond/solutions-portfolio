@@ -28,7 +28,7 @@ const SITE = {
         "url": "https://www.linkedin.com/in/solution-abiola/"
       },
       {
-        "label": "Whatsapp",
+        "label": "WhatsApp",
         "url": "https://wa.me/2347037983995?text=Hi%20Solution,%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
       }
     ],
@@ -51,7 +51,7 @@ const SITE = {
     ]
   },
   "theme": {
-    "accent": "#FF4D2E",
+    "accent": "#FE6900",
     "bg": "#010007ff",
     "text": "#F5F5F5",
     "fontHeading": "'Playfair Display', serif",
