@@ -194,7 +194,7 @@
     // Social grid is rendered by filters.js so the chip state and the grid
     // stay in sync. It is still fed from the same PROJECTS array.
     if (window.SocialFilters && typeof window.SocialFilters.mount === 'function') {
-      window.SocialFilters.mount(byCategory('social'), cardMarkup);
+      window.SocialFilters.mount(PROJECTS.filter(p => p.category === 'social' || p.subcategory === 'real-estate'), cardMarkup);
     } else {
       // Fallback: no filters.js loaded, show everything unfiltered.
       renderGrid('#socialGrid', byCategory('social'), 'No social work yet.');

@@ -174,6 +174,11 @@
     const chipButtons = () => Array.from(chipsEl.querySelectorAll('[data-filter]'));
 
     let currentValue = 'all';
+    // Real-estate projects live in Brand Identity; keep them out of the
+    // default All view here, they appear under their own chip.
+    cards.forEach(({ el, project }) => {
+      if (project.category !== 'social') el.style.display = 'none';
+    });
 
     // Announce the current filter + match count via the aria-live status node.
     const updateStatus = (count) => {
@@ -197,13 +202,13 @@
       // Count matches before mutating, so we can update the status and
       // empty-state without a second pass.
       const matchingCount = cards.reduce(
-        (n, { project }) => n + (value === 'all' || project.subcategory === value ? 1 : 0),
+        (n, { project }) => n + ((value === 'all' ? project.category === 'social' : project.subcategory === value) ? 1 : 0),
         0
       );
 
       runFlip(grid, cardEls, () => {
         cards.forEach(({ el, project }) => {
-          const matches = value === 'all' || project.subcategory === value;
+          const matches = value === 'all' ? project.category === 'social' : project.subcategory === value;
           // Inline display is used (rather than the `hidden` attribute)
           // because .card sets display:flex, which overrides the UA's
           // default [hidden]{display:none}. Setting display:'' reverts to
