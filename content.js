@@ -156,7 +156,7 @@ const PROJECTS = [
       "id": "brand-003",
       "title": "Halvern Court",
       "category": "brand-identity",
-      "subcategory": "Real Estate",
+      "subcategory": "real-estate",
       "year": "2026",
       "client": "Hauwa Lawal",
       "thumbnail": "assets/images/Brand/Halvern Court/halvern-hoarding-signage.webp",
@@ -396,7 +396,7 @@ const PROJECTS = [
   },
   {
     "id": "social-006",
-    "title": "Onyx-Ihotu Ihotu Integrated Services",
+    "title": "Onyx-Ihotu Integrated Services",
     "category": "social",
     "subcategory": "food",
     "year": "2026",
