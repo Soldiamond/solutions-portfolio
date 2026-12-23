@@ -266,3 +266,11 @@ body.is-ready .scroll-cue { opacity: 1; transform: translateY(0); }
   .cursor { display: none !important; }
   .scroll-cue__line::after { animation: none !important; }
 }
+/* Touch / small screens: show reveal content immediately so cards and
+   their buttons are never hidden waiting on the scroll animation. */
+@media (hover: none), (max-width: 720px) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
