@@ -162,6 +162,7 @@ const PROJECTS = [
       "thumbnail": "assets/images/Brand/Halvern Court/halvern-hoarding-signage.webp",
       "cover": "assets/images/Brand/Halvern Court/halvern-hoarding-signage.webp",
       "gallery": [
+      "assets/images/Brand/Halvern Court/halvern-hoarding-signage.webp",
           "assets/images/Brand/Halvern Court/halvern-brochure-price-list.webp",
           "assets/images/Brand/Halvern Court/halvern-website-social.webp",
           "assets/images/Brand/Halvern Court/halvern-handover-pack.webp"
