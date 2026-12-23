@@ -217,7 +217,7 @@ const PROJECTS = [
     "category": "logo",
     "subcategory": null,
     "year": "2026",
-    "client": "BTB",
+    "client": "Beyond the Brief Challenge",
     "thumbnail": "assets/images/logos/Reset-FitnessLogo.webp",
     "cover": "assets/images/logos/Reset-FitnessLogo.webp",
     "gallery": [
@@ -305,7 +305,7 @@ const PROJECTS = [
     ],
     "featured": false,
     "caseStudy": {
-      "overview": "Social media design for the ByteBox app launch.",
+      "overview": "Social media design for the ByteBox app launch, created for the Beyond the Brief design challenge — a daily brief series where each day brings a fictional client and a creative constraint to break.",
       "deliverables": [
         "App Launch",
         "Social"
@@ -437,7 +437,7 @@ const PROJECTS = [
     "category": "social",
     "subcategory": "product",
     "year": "2026",
-    "client": "BTB",
+    "client": "Beyond the Brief Challenge",
     "thumbnail": "assets/images/Fliers/Pulse-Packaging.webp",
     "cover": "assets/images/Fliers/Pulse-Packaging.webp",
     "gallery": [],
@@ -448,7 +448,7 @@ const PROJECTS = [
     ],
     "featured": false,
     "caseStudy": {
-      "overview": "Packaging and social design for Pulse Energy Drink.",
+      "overview": "Packaging and social design for Pulse Energy Drink, created for the Beyond the Brief design challenge — a daily brief series where each day brings a fictional client and a creative constraint to break.",
       "deliverables": [
         "Products",
         "Social"
@@ -462,7 +462,7 @@ const PROJECTS = [
     "category": "social",
     "subcategory": "product",
     "year": "2026",
-    "client": "BTB",
+    "client": "Beyond the Brief Challenge",
     "thumbnail": "assets/images/Fliers/FormFurnitureDesign.webp",
     "cover": "assets/images/Fliers/FormFurnitureDesign.webp",
     "gallery": [],
@@ -473,7 +473,7 @@ const PROJECTS = [
     ],
     "featured": false,
     "caseStudy": {
-      "overview": "Social media design for Form Furniture.",
+      "overview": "Social media design for Form Furniture, created for the Beyond the Brief design challenge — a daily brief series where each day brings a fictional client and a creative constraint to break.",
       "deliverables": [
         "Products",
         "Social"
