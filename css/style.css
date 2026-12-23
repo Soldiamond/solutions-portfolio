@@ -10,7 +10,7 @@
 /* ------------------------------------------------------------ Design tokens */
 :root {
   /* Colors — overwritten at runtime from SITE.theme */
-  --accent: #FF4D2E;
+  --accent: #FE6900;
   --bg:     #0E0E0E;
   --text:   #F5F5F5;
 
