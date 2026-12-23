@@ -153,6 +153,38 @@ const PROJECTS = [
     }
   },
   {
+      "id": "brand-003",
+      "title": "Halvern Court",
+      "category": "brand-identity",
+      "subcategory": "Real Estate",
+      "year": "2026",
+      "client": "Hauwa Lawal",
+      "thumbnail": "assets/images/Brand/Halvern Court/halvern-hoarding-signage.webp",
+      "cover": "assets/images/Brand/Halvern Court/halvern-hoarding-signage.webp",
+      "gallery": [
+          "assets/images/Brand/Halvern Court/halvern-brochure-price-list.webp",
+          "assets/images/Brand/Halvern Court/halvern-website-social.webp",
+          "assets/images/Brand/Halvern Court/halvern-handover-pack.webp"
+      ],
+      "tags": [
+          "Identity",
+          "Real Estate",
+          "Logo"
+      ],
+      "featured": false,
+      "caseStudy": {
+          "overview": "Brand identity for Halvern, an Abuja residential developer behind Halvern Court in Lokogoma — built around “The Threshold”: assured, direct and warm, with proof over hype. A lowercase serif wordmark and an “h” submark with a tall arch counter, in Plaster, Midnight Teal and Laterite, rolled out across hoarding, brochure, social and handover materials.",
+          "deliverables": [
+              "Logo suite",
+              "Submark",
+              "Pattern",
+              "Signage",
+              "Brochure"
+          ],
+          "videos": []
+      }
+  },
+  {
     "id": "logo-001",
     "title": "EasyPay",
     "category": "logo",
