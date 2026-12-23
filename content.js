@@ -85,8 +85,8 @@ const PROJECTS = [
     ],
     "tags": [
       "Branding",
-      "Packaging",
-      "Art Direction"
+      "Church",
+      "Identity"
     ],
     "featured": true,
     "caseStudy": {
@@ -198,7 +198,7 @@ const PROJECTS = [
     ],
     "tags": [
       "Logomark",
-      "FinTech"
+      "Fintech"
     ],
     "featured": true,
     "caseStudy": {
@@ -247,6 +247,7 @@ const PROJECTS = [
     "cover": "assets/images/Editorial/New magazine.webp",
     "gallery": [],
     "tags": [
+      "Editorial",
       "Layout",
       "Print"
     ],
@@ -277,13 +278,11 @@ const PROJECTS = [
     ],
     "featured": false,
     "caseStudy": {
-      "overview": "A 5-part social media rollout for the Easter season.",
-      "challenge": "The church wanted to stand out on Instagram without losing its traditional tone.",
-      "approach": "We paired high-contrast typography with a consistent warm color palette. Each flier had a clear call-to-action.",
-      "outcome": "Highest engagement rate of the year for the church's social channels.",
+      "overview": "Build Up, We Rise Initiative is a non-profit organisation centred on teenagers and young people, helping them know themselves and grow in Christ.",
+      "challenge": "The team wanted to stand out in a way that would call in more young people beyond their own existing members.",
       "deliverables": [
-        "5 Instagram posts",
-        "3 Story templates"
+        "Campaign",
+        "Social"
       ],
       "videos": []
     }
@@ -300,6 +299,7 @@ const PROJECTS = [
     "gallery": [],
     "tags": [
       "App Launch",
+      "Tech",
       "Social"
     ],
     "featured": false,
@@ -405,7 +405,7 @@ const PROJECTS = [
     "gallery": [],
     "tags": [
       "Food",
-      "Products",
+      "Catering",
       "Social"
     ],
     "featured": false,
@@ -430,7 +430,8 @@ const PROJECTS = [
     "cover": "assets/images/Fliers/Pulse-Packaging.webp",
     "gallery": [],
     "tags": [
-      "Products",
+      "Product",
+      "Packaging",
       "Social"
     ],
     "featured": false,
@@ -454,7 +455,8 @@ const PROJECTS = [
     "cover": "assets/images/Fliers/FormFurnitureDesign.webp",
     "gallery": [],
     "tags": [
-      "Products",
+      "Product",
+      "Furniture",
       "Social"
     ],
     "featured": false,
@@ -471,7 +473,7 @@ const PROJECTS = [
     "id": "social-009",
     "title": "New Week Flier",
     "category": "social",
-    "subcategory": "product",
+    "subcategory": null,
     "year": "2026",
     "client": "Self-Initiated",
     "thumbnail": "assets/images/Fliers/Design-Breakdown/new-week-march.webp",
@@ -483,7 +485,8 @@ const PROJECTS = [
       "assets/images/Fliers/Design-Breakdown/new-week-march-4.webp"
     ],
     "tags": [
-      "Products",
+      "Motivational",
+      "Design Breakdown",
       "Social"
     ],
     "featured": false,

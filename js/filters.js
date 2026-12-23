@@ -25,7 +25,8 @@
     { value: 'real-estate', label: 'Real Estate' },
     { value: 'fintech',     label: 'Fintech' },
     { value: 'food',        label: 'Food' },
-    { value: 'product',     label: 'Products' }
+    { value: 'product',     label: 'Products' },
+    { value: 'awareness',   label: 'Awareness' }
   ];
 
   // Matches the transition duration on .card.is-flipping in animations.css.
