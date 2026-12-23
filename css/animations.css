@@ -1,0 +1,268 @@
+/* ============================================================================
+   animations.css — all motion in one place
+   ----------------------------------------------------------------------------
+   Every animated rule here is also disabled by the global prefers-reduced-motion
+   block at the bottom of style.css. Keep that in mind: reduced-motion users get
+   static end-states, not broken layout.
+   ========================================================================== */
+
+/* ---------------------------------------------------------- Reveal base */
+/* Elements marked [data-reveal] start hidden and translate slightly, then get
+   the .in-view class from animations.js via IntersectionObserver. */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity   var(--dur-slow) var(--ease-out),
+              transform var(--dur-slow) var(--ease-out);
+  /* --i is set per-child by JS to stagger siblings; defaults to 0 */
+  transition-delay: calc(var(--i, 0) * 90ms);
+  will-change: opacity, transform;
+}
+[data-reveal].in-view {
+  opacity: 1;
+  transform: translateY(0);
+  /* Drop the hint so the browser can stop promoting layers after entry */
+  will-change: auto;
+}
+
+/* Directional variants — used sparingly for section heads */
+[data-reveal="left"]  { transform: translateX(-28px); }
+[data-reveal="right"] { transform: translateX(28px); }
+[data-reveal="scale"] { transform: scale(0.96); }
+[data-reveal="left"].in-view,
+[data-reveal="right"].in-view,
+[data-reveal="scale"].in-view { transform: none; }
+
+/* ---------------------------------------------------------- Hero intro */
+/* The hero does NOT use [data-reveal]; it runs once on load. animations.js
+   splits the headline into per-character spans and staggers them. */
+
+.hero__title .char {
+  opacity: 0;
+  transform: translateY(110%) rotate(4deg);
+  display: inline-block;
+  transform-origin: bottom left;
+}
+
+/* animations.js adds .is-ready to <body> once fonts are loaded (or timeout).
+   That triggers the headline reveal and the fade-ups beneath it. */
+body.is-ready .hero__title .char {
+  animation: char-rise 720ms var(--ease-out) forwards;
+  /* --d is per-character delay, set inline by JS */
+  animation-delay: var(--d, 0ms);
+}
+
+@keyframes char-rise {
+  0%   { opacity: 0; transform: translateY(110%) rotate(4deg); }
+  60%  { opacity: 1; }
+  100% { opacity: 1; transform: translateY(0) rotate(0); }
+}
+
+/* Tagline, eyebrow, and buttons fade up after the headline finishes */
+[data-hero-fade] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
+}
+body.is-ready [data-hero-fade] {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Stagger the fade-ups behind the headline. Headline runs ~0.7s + chars. */
+body.is-ready [data-hero-fade]:nth-of-type(1) { transition-delay: 650ms; }
+body.is-ready [data-hero-fade]:nth-of-type(2) { transition-delay: 780ms; }
+body.is-ready [data-hero-fade]:nth-of-type(3) { transition-delay: 900ms; }
+
+/* Scroll cue drifts in last, and pulses forever */
+.scroll-cue {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 700ms var(--ease-out) 1100ms,
+              transform 700ms var(--ease-out) 1100ms;
+}
+body.is-ready .scroll-cue { opacity: 1; transform: translateY(0); }
+
+/* ---------------------------------------------------------- Card hover */
+/* Caption slides up + image scales on hover. Both are on the .card__media
+   and .card__body, so the whole tile feels alive without moving the grid. */
+.card__body {
+  transform: translateY(6px);
+  transition: transform var(--dur-slow) var(--ease-out);
+}
+.card:hover .card__body { transform: translateY(0); }
+
+/* Card tag chips get a subtle accent tint on hover */
+.card:hover .card__tag {
+  border-color: var(--accent-soft);
+  color: var(--muted);
+}
+
+/* ---------------------------------------------------------- Buttons */
+/* Underline wipe on the ghost button — the primary button already shifts color */
+.btn--ghost {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.btn--ghost::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--dur-mid) var(--ease-out);
+  z-index: -1;
+}
+.btn--ghost:hover::before { transform: scaleX(1); }
+.btn--ghost:hover { color: var(--bg); border-color: var(--accent); }
+
+/* ---------------------------------------------------------- Nav overlay */
+/* Slide + fade the mobile menu. The list items stagger in behind it. */
+.nav-overlay__list .nav__link {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 480ms var(--ease-out),
+              transform 480ms var(--ease-out);
+}
+.nav-overlay.is-open .nav-overlay__list .nav__link {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Stagger children with nth-child so we don't need JS for the offsets */
+.nav-overlay.is-open .nav-overlay__list li:nth-child(1) .nav__link { transition-delay:  60ms; }
+.nav-overlay.is-open .nav-overlay__list li:nth-child(2) .nav__link { transition-delay: 120ms; }
+.nav-overlay.is-open .nav-overlay__list li:nth-child(3) .nav__link { transition-delay: 180ms; }
+.nav-overlay.is-open .nav-overlay__list li:nth-child(4) .nav__link { transition-delay: 240ms; }
+.nav-overlay.is-open .nav-overlay__list li:nth-child(5) .nav__link { transition-delay: 300ms; }
+.nav-overlay.is-open .nav-overlay__list li:nth-child(6) .nav__link { transition-delay: 360ms; }
+.nav-overlay.is-open .nav-overlay__list li:nth-child(7) .nav__link { transition-delay: 420ms; }
+
+.nav-overlay__socials {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 400ms var(--ease-out) 480ms,
+              transform 400ms var(--ease-out) 480ms;
+}
+.nav-overlay.is-open .nav-overlay__socials {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------------------------------------------------------- Marquee */
+/* The track is duplicated 2x by animations.js, so a -50% translate loops cleanly. */
+.marquee__track { will-change: transform; }
+
+/* Pause on hover so users can actually read it if they want */
+.marquee:hover .marquee__track { animation-play-state: paused; }
+
+/* ---------------------------------------------------------- FLIP filter */
+/* When filters.js switches chips, cards animate from their old position to
+   their new one using the FLIP technique. The class below is applied to the
+   card during the transition so we can override the default opacity fade. */
+.card.is-flipping {
+  transition: transform 480ms var(--ease-out),
+              opacity   320ms var(--ease-out);
+  will-change: transform, opacity;
+}
+
+/* Cards that are leaving the grid fade + shrink before being hidden */
+.card.is-leaving {
+  opacity: 0;
+  transform: scale(0.94);
+  pointer-events: none;
+}
+
+/* Chips get a pop when selected so the interaction has a micro-commit */
+.chip[aria-selected="true"] {
+  animation: chip-pop 320ms var(--ease-out);
+}
+@keyframes chip-pop {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+/* ---------------------------------------------------------- Brand panel */
+/* Panel entrance is driven by .is-open on #brandPanel, which brandPanel.js
+   toggles after unhiding the element. The stagger inside is on .panel__body
+   children, so the whole case study reveals top-down. */
+.panel.is-open .panel__eyebrow,
+.panel.is-open .panel__title,
+.panel.is-open .panel__meta,
+.panel.is-open .panel__cover,
+.panel.is-open .case-block,
+.panel.is-open .case-videos,
+.panel.is-open .case-gallery {
+  animation: panel-item-in 620ms var(--ease-out) both;
+}
+
+/* Sequential delays — same order as they appear in the DOM */
+.panel.is-open .panel__eyebrow { animation-delay:  80ms; }
+.panel.is-open .panel__title   { animation-delay: 140ms; }
+.panel.is-open .panel__meta    { animation-delay: 200ms; }
+.panel.is-open .panel__cover   { animation-delay: 260ms; }
+.panel.is-open .panel__body > *:nth-child(1) { animation-delay: 340ms; }
+.panel.is-open .panel__body > *:nth-child(2) { animation-delay: 400ms; }
+.panel.is-open .panel__body > *:nth-child(3) { animation-delay: 460ms; }
+.panel.is-open .panel__body > *:nth-child(4) { animation-delay: 520ms; }
+.panel.is-open .panel__body > *:nth-child(5) { animation-delay: 580ms; }
+.panel.is-open .panel__body > *:nth-child(6) { animation-delay: 640ms; }
+.panel.is-open .panel__body > *:nth-child(7) { animation-delay: 700ms; }
+.panel.is-open .panel__body > *:nth-child(8) { animation-delay: 760ms; }
+
+@keyframes panel-item-in {
+  0%   { opacity: 0; transform: translateY(18px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------------------------------------------------- Cursor */
+/* The custom cursor fades/sizes on hover of interactive targets.
+   animations.js toggles .is-hovering based on closest('a, button, [data-cursor]'). */
+.cursor {
+  transition: width  220ms var(--ease-out),
+              height 220ms var(--ease-out),
+              background-color 220ms var(--ease-out),
+              opacity 200ms var(--ease-out),
+              transform 80ms linear;
+}
+/* On hover, keep it flat and let the ring grow — no mix-blend halo */
+.cursor.is-hovering {
+  background: transparent;
+  border-color: var(--accent);
+}
+
+/* ---------------------------------------------------------- Reduced motion */
+/* Second safety net. style.css already nukes all durations, but this also
+   forces the end-state of the reveal + hero + panel animations so nothing is
+   left mid-flight if the class-based flow is interrupted. */
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .hero__title .char {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+  [data-hero-fade] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .scroll-cue { opacity: 1 !important; transform: none !important; }
+  .nav-overlay__list .nav__link,
+  .nav-overlay__socials { opacity: 1 !important; transform: none !important; }
+  .card__body { transform: none !important; }
+  .panel.is-open .panel__eyebrow,
+  .panel.is-open .panel__title,
+  .panel.is-open .panel__meta,
+  .panel.is-open .panel__cover,
+  .panel.is-open .panel__body > * {
+    opacity: 1 !important; transform: none !important; animation: none !important;
+  }
+  .marquee__track { animation: none !important; }
+  .cursor { display: none !important; }
+  .scroll-cue__line::after { animation: none !important; }
+}
