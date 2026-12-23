@@ -296,7 +296,7 @@
       const email   = String(data.get('email')   || '').trim();
       const message = String(data.get('message') || '').trim();
       // Open WhatsApp with the enquiry pre-filled; visitor just taps send.
-      const text = encodeURIComponent(`Hi Solution, I'm ${name} (${email}).\n\n${message}`);
+      const text = encodeURIComponent(`Hi Solution, I'm ${name}${email ? ` (${email})` : ''}.\n\n${message}`);
       window.open(`https://wa.me/2347037983995?text=${text}`, '_blank', 'noopener');
       setStatus('Opening WhatsApp…', 'success');
     });
