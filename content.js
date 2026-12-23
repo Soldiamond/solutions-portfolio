@@ -1,0 +1,472 @@
+/* ============================================================================
+   content.js — THE ONLY FILE YOU NEED TO EDIT FOR CONTENT
+   ----------------------------------------------------------------------------
+   Everything the designer can rebrand lives here: personal info, theme, projects.
+   Edit this file, save, refresh the page. Nothing else needs to change.
+   ========================================================================== */
+
+const SITE = {
+  "designer": {
+    "name": "Solution Abiola",
+    "tagline": "Graphic Designer & Brand Designer",
+    "bio": "I bring Ideas to life one pixel at a time into brand systems that hold up under pressure — from the first sketch to the rollout deck. 4+ years across identity, editorial, and social, with a bias toward work that reads clearly at any size.",
+    "avatar": "assets/images/avatar.png",
+    "email": "abiolasolution06@gmail.com",
+    "phone": "+234 703 798 3995",
+    "resumeUrl": "assets/document/Resume.pdf",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/solgrafix/"
+      },
+      {
+        "label": "Behance",
+        "url": "https://www.behance.net/abiolasolutionz"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/solution-abiola/"
+      },
+      {
+        "label": "Whatsapp",
+        "url": "https://wa.me/2347037983995?text=Hi%20Solution,%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+      }
+    ],
+    "skills": [
+      "Brand Identity",
+      "Logo Design",
+      "Art Direction",
+      "Editorial Layout",
+      "Typography",
+      "Packaging",
+      "Social Campaigns"
+    ],
+    "tools": [
+      "Illustrator",
+      "Photoshop",
+      "InDesign",
+      "CorelDraw",
+      "Capcut",
+      "Wondershare Filmora"
+    ]
+  },
+  "theme": {
+    "accent": "#FF4D2E",
+    "bg": "#010007ff",
+    "text": "#F5F5F5",
+    "fontHeading": "'Playfair Display', serif",
+    "fontBody": "'Inter', sans-serif"
+  }
+};
+
+const PROJECTS = [
+  {
+    "id": "brand-001",
+    "title": "The Bridge Community Church",
+    "category": "brand-identity",
+    "subcategory": null,
+    "year": "2026",
+    "client": "Self-Initiated",
+    "thumbnail": "assets/images/Brand/the-bridge-community-church/brandcover.webp",
+    "cover": "assets/images/Brand/the-bridge-community-church/brandcover.webp",
+    "gallery": [
+      "assets/images/Brand/the-bridge-community-church/about-brand.webp",
+      "assets/images/Brand/the-bridge-community-church/brand-logos.webp",
+      "assets/images/Brand/the-bridge-community-church/brand-colors.webp",
+      "assets/images/Brand/the-bridge-community-church/brans-signage.webp",
+      "assets/images/Brand/the-bridge-community-church/brand-mockcups-bus.webp",
+      "assets/images/Brand/the-bridge-community-church/brand-mockups-bags.webp",
+      "assets/images/Brand/the-bridge-community-church/brand-mockups-cards.webp",
+      "assets/images/Brand/the-bridge-community-church/brand-mockups-fliers.webp",
+      "assets/images/Brand/the-bridge-community-church/brand-mockups-mugs.webp",
+      "assets/images/Brand/the-bridge-community-church/brand-mockups-sta.webp",
+      "assets/images/Brand/the-bridge-community-church/brand-mockups-bo.webp",
+      "assets/images/Brand/the-bridge-community-church/Brand TBCC-13.webp"
+    ],
+    "tags": [
+      "Branding",
+      "Packaging",
+      "Art Direction"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "The Bridge Community Church is not just like any other community church, rather one that goes beyond the normal church service, but also welcome you as you are, while helping you grow and feeling more connected.",
+      "challenge": "The bridge community church didn't want to be seen as other community church, they wanted the brand to represent community at first glance, even before the service",
+      "approach": "The brand of TBCC was deduced from their trust worthiness and willingness to be open and accepting. The color palette, (#4004080) and (#E0CD67) were chosen to reflect just that",
+      "outcome": "When the brand was created and the fliers and merchs went out, the numerical growth of the church was unforeseen, and most importantly people were finding purpose and a reason to live on",
+      "deeperInfo": "The accent orange is drawn from the interior tilework of the original location — a physical detail customers already associate with the space. Tone of voice is plain, warm, and unsentimental: short sentences, no exclamation marks. The mark's open counter is intentional; it reads as a gap in a circle, the pause the brand is named for.",
+      "deliverables": [
+        "Logo suite",
+        "Packaging",
+        "Stationery",
+        "Social kit",
+        "Signage"
+      ],
+      "videos": [
+        {
+          "src": "assets/videos/TBCC/TBCC-logo-anim.mp4",
+          "webm": "assets/videos/TBCC/TBCC-logo.webm",
+          "poster": "assets/images/Brand/the-bridge-community-church/TBCC-Thumbnail.webp",
+          "caption": "Primary logo animation — Building Purpose, Changing lives"
+        }
+      ]
+    }
+  },
+  {
+    "id": "brand-002",
+    "title": "Rosée Cosmetics",
+    "category": "brand-identity",
+    "subcategory": null,
+    "year": "2025",
+    "client": "Chioma Ezeabata CEO Rosée Cosmetics",
+    "thumbnail": "assets/images/Brand/Roose Cosmetics/Roose Rebrand-1.webp",
+    "cover": "assets/images/Brand/Roose Cosmetics/Roose Rebrand-1.webp",
+    "gallery": [
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand Tote.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand towel.webp",
+      "assets/images/Brand/Roose Cosmetics/Rosee-Rebrand.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-2.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-3.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-4.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-5.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-6.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-7.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-8.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-9.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-10.webp",
+      "assets/images/Brand/Roose Cosmetics/Roose Rebrand-11.webp"
+    ],
+    "tags": [
+      "Identity",
+      "Cosmetics",
+      "Logo"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Brand identity and packaging design for Rosée Cosmetics, rolled out across tote, towel and product mockups.",
+      "deliverables": [
+        "Identity",
+        "Cosmetics",
+        "Logo"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "logo-001",
+    "title": "EasyPay",
+    "category": "logo",
+    "subcategory": null,
+    "year": "2026",
+    "client": "EasyPay",
+    "thumbnail": "assets/images/logos/Logo EasyPay.webp",
+    "cover": "assets/images/logos/Logo EasyPay.webp",
+    "gallery": [
+      "assets/images/logos/Flier EasyPay.webp"
+    ],
+    "tags": [
+      "Logomark",
+      "FinTech"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Logo and campaign flier design for EasyPay.",
+      "deliverables": [
+        "Logomark",
+        "FinTech"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "logo-002",
+    "title": "Reset Fitness",
+    "category": "logo",
+    "subcategory": null,
+    "year": "2026",
+    "client": "BTB",
+    "thumbnail": "assets/images/logos/Reset-FitnessLogo.webp",
+    "cover": "assets/images/logos/Reset-FitnessLogo.webp",
+    "gallery": [
+      "assets/images/logos/Reset-FitnessDesign.webp"
+    ],
+    "tags": [
+      "Wordmark",
+      "Fitness"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Logo design for Reset Fitness.",
+      "deliverables": [
+        "Wordmark",
+        "Fitness"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "ed-001",
+    "title": "Northern Region Youth Magazine",
+    "category": "editorial",
+    "subcategory": null,
+    "year": "2024",
+    "client": "Northern Region Youth Editorial Team",
+    "thumbnail": "assets/images/Editorial/New magazine.webp",
+    "cover": "assets/images/Editorial/New magazine.webp",
+    "gallery": [],
+    "tags": [
+      "Layout",
+      "Print"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Editorial layout design for the Northern Region Youth Magazine.",
+      "deliverables": [
+        "Layout",
+        "Print"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "social-001",
+    "title": "Build Up, We Rise Initiative",
+    "category": "social",
+    "subcategory": "church",
+    "year": "2025",
+    "client": "BUWRI Media Team",
+    "thumbnail": "assets/images/Fliers/Buwr mocked.webp",
+    "cover": "assets/images/Fliers/Buwr mocked.webp",
+    "gallery": [],
+    "tags": [
+      "Church",
+      "Campaign",
+      "Social"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "A 5-part social media rollout for the Easter season.",
+      "challenge": "The church wanted to stand out on Instagram without losing its traditional tone.",
+      "approach": "We paired high-contrast typography with a consistent warm color palette. Each flier had a clear call-to-action.",
+      "outcome": "Highest engagement rate of the year for the church's social channels.",
+      "deliverables": [
+        "5 Instagram posts",
+        "3 Story templates"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "social-002",
+    "title": "ByteBox App Launch",
+    "category": "social",
+    "subcategory": "product",
+    "year": "2026",
+    "client": "ByteBox",
+    "thumbnail": "assets/images/Fliers/ByteBoxDesign.webp",
+    "cover": "assets/images/Fliers/ByteBoxDesign.webp",
+    "gallery": [],
+    "tags": [
+      "App Launch",
+      "Social"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Social media design for the ByteBox app launch.",
+      "deliverables": [
+        "App Launch",
+        "Social"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "social-003",
+    "title": "EasyPay Campaign",
+    "category": "social",
+    "subcategory": "fintech",
+    "year": "2026",
+    "client": "EasyPay",
+    "thumbnail": "assets/images/Fliers/flier-EasyPay.webp",
+    "cover": "assets/images/Fliers/flier-EasyPay.webp",
+    "gallery": [
+      "assets/images/Fliers/flier-EasyPay.webp"
+    ],
+    "tags": [
+      "Fintech",
+      "Product",
+      "Social"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Social campaign flier design for EasyPay.",
+      "deliverables": [
+        "Fintech",
+        "Product",
+        "Social"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "social-004",
+    "title": "Speak Up Foundation",
+    "category": "social",
+    "subcategory": "awareness",
+    "year": "2026",
+    "client": "Speak Up Foundation",
+    "thumbnail": "assets/images/Fliers/SpeakUp Foundation.webp",
+    "cover": "assets/images/Fliers/SpeakUp Foundation.webp",
+    "gallery": [],
+    "tags": [
+      "Event",
+      "Social",
+      "Awareness"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Awareness campaign design for Speak Up Foundation.",
+      "deliverables": [
+        "Food",
+        "Event",
+        "Social",
+        "Awareness"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "social-005",
+    "title": "Élan",
+    "category": "social",
+    "subcategory": "product",
+    "year": "2026",
+    "client": "Élan",
+    "thumbnail": "assets/images/Fliers/Flier-ÉLAN.webp",
+    "cover": "assets/images/Fliers/Flier-ÉLAN.webp",
+    "gallery": [],
+    "tags": [
+      "Product",
+      "Fashion",
+      "Social"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Social media design for Élan.",
+      "deliverables": [
+        "Product",
+        "Fashion",
+        "Social"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "social-006",
+    "title": "Onyx-Ihotu Ihotu Integrated Services",
+    "category": "social",
+    "subcategory": "food",
+    "year": "2026",
+    "client": "Chef Naomi",
+    "thumbnail": "assets/images/Fliers/Onyx Ihotu new flier.webp",
+    "cover": "assets/images/Fliers/Onyx Ihotu new flier.webp",
+    "gallery": [],
+    "tags": [
+      "Food",
+      "Products",
+      "Social"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Flier design for Onyx-Ihotu Integrated Services.",
+      "deliverables": [
+        "Food",
+        "Products",
+        "Social"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "social-007",
+    "title": "Pulse Energy Drink",
+    "category": "social",
+    "subcategory": "product",
+    "year": "2026",
+    "client": "BTB",
+    "thumbnail": "assets/images/Fliers/Pulse-Packaging.webp",
+    "cover": "assets/images/Fliers/Pulse-Packaging.webp",
+    "gallery": [],
+    "tags": [
+      "Products",
+      "Social"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Packaging and social design for Pulse Energy Drink.",
+      "deliverables": [
+        "Products",
+        "Social"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "social-008",
+    "title": "Form Furniture",
+    "category": "social",
+    "subcategory": "product",
+    "year": "2026",
+    "client": "BTB",
+    "thumbnail": "assets/images/Fliers/FormFurnitureDesign.webp",
+    "cover": "assets/images/Fliers/FormFurnitureDesign.webp",
+    "gallery": [],
+    "tags": [
+      "Products",
+      "Social"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "Social media design for Form Furniture.",
+      "deliverables": [
+        "Products",
+        "Social"
+      ],
+      "videos": []
+    }
+  },
+  {
+    "id": "social-009",
+    "title": "New Week Flier",
+    "category": "social",
+    "subcategory": "product",
+    "year": "2026",
+    "client": "Self-Initiated",
+    "thumbnail": "assets/images/Fliers/Design-Breakdown/new-week-march.webp",
+    "cover": "assets/images/Fliers/Design-Breakdown/new-week-march.webp",
+    "gallery": [
+      "assets/images/Fliers/Design-Breakdown/new-week-march-1.webp",
+      "assets/images/Fliers/Design-Breakdown/new-week-march-2.webp",
+      "assets/images/Fliers/Design-Breakdown/new-week-march-3.webp",
+      "assets/images/Fliers/Design-Breakdown/new-week-march-4.webp"
+    ],
+    "tags": [
+      "Products",
+      "Social"
+    ],
+    "featured": false,
+    "caseStudy": {
+      "overview": "A design breakdown series for a New Week flier.",
+      "deliverables": [
+        "Products",
+        "Social"
+      ],
+      "videos": []
+    }
+  }
+];
+
+// Make both objects available to the other scripts.
+// main.js reads these; nothing else touches content.
+window.SITE = SITE;
+window.PROJECTS = PROJECTS;
