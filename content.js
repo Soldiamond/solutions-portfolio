@@ -158,7 +158,7 @@ const PROJECTS = [
       "category": "brand-identity",
       "subcategory": "real-estate",
       "year": "2026",
-      "client": "Hauwa Lawal",
+      "client": "Self-Initiated",
       "thumbnail": "assets/images/Brand/Halvern Court/halvern-cover-portrait.webp",
       "cover": "assets/images/Brand/Halvern Court/halvern-cover-portrait.webp",
       "gallery": [
