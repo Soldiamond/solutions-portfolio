@@ -932,3 +932,11 @@ p  { margin: 0; }
     scroll-behavior: auto !important;
   }
 }
+/* WhatsApp contact button */
+.btn--whatsapp {
+  background: #25d366;
+  color: #07301a;
+  border-color: #25d366;
+  margin-top: 1rem;
+}
+.btn--whatsapp:hover { filter: brightness(1.06); }
