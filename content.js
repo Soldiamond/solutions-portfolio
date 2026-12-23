@@ -159,8 +159,8 @@ const PROJECTS = [
       "subcategory": "real-estate",
       "year": "2026",
       "client": "Hauwa Lawal",
-      "thumbnail": "assets/images/Brand/Halvern Court/halvern-hoarding-signage.webp",
-      "cover": "assets/images/Brand/Halvern Court/halvern-hoarding-signage.webp",
+      "thumbnail": "assets/images/Brand/Halvern Court/halvern-cover-portrait.webp",
+      "cover": "assets/images/Brand/Halvern Court/halvern-cover-portrait.webp",
       "gallery": [
       "assets/images/Brand/Halvern Court/halvern-hoarding-signage.webp",
           "assets/images/Brand/Halvern Court/halvern-brochure-price-list.webp",
