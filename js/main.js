@@ -58,7 +58,6 @@
     { id: 'featured',       label: 'Featured' },
     { id: 'brand-identity', label: 'Brand' },
     { id: 'logo',           label: 'Logo' },
-    { id: 'editorial',      label: 'Editorial' },
     { id: 'social',         label: 'Social' },
     { id: 'about',          label: 'About' },
     { id: 'contact',        label: 'Contact' }
@@ -189,7 +188,6 @@
 
     renderGrid('#brandGrid',      byCategory('brand-identity'), 'No brand identity work yet.');
     renderGrid('#logoGrid',       byCategory('logo'),           'No logo work yet.');
-    renderGrid('#editorialGrid',  byCategory('editorial'),      'No editorial work yet.');
 
     // Social grid is rendered by filters.js so the chip state and the grid
     // stay in sync. It is still fed from the same PROJECTS array.
