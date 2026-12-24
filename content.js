@@ -9,7 +9,7 @@ const SITE = {
   "designer": {
     "name": "Solution Abiola",
     "tagline": "Graphic Designer & Brand Designer",
-    "bio": "I bring Ideas to life one pixel at a time into brand systems that hold up under pressure — from the first sketch to the rollout deck. 4+ years across identity, editorial, and social, with a bias toward work that reads clearly at any size.",
+    "bio": "I bring Ideas to life one pixel at a time into brand systems that hold up under pressure — from the first sketch to the rollout deck. 4+ years across identity, logo, and social, with a bias toward work that reads clearly at any size.",
     "avatar": "assets/images/avatar.png",
     "email": "abiolasolution06@gmail.com",
     "phone": "+234 703 798 3995",
@@ -36,7 +36,6 @@ const SITE = {
       "Brand Identity",
       "Logo Design",
       "Art Direction",
-      "Editorial Layout",
       "Typography",
       "Packaging",
       "Social Campaigns"
@@ -269,31 +268,6 @@ const PROJECTS = [
       "deliverables": [
         "Wordmark",
         "Fitness"
-      ],
-      "videos": []
-    }
-  },
-  {
-    "id": "ed-001",
-    "title": "Northern Region Youth Magazine",
-    "category": "editorial",
-    "subcategory": null,
-    "year": "2024",
-    "client": "Northern Region Youth Editorial Team",
-    "thumbnail": "assets/images/Editorial/New magazine.webp",
-    "cover": "assets/images/Editorial/New magazine.webp",
-    "gallery": [],
-    "tags": [
-      "Editorial",
-      "Layout",
-      "Print"
-    ],
-    "featured": false,
-    "caseStudy": {
-      "overview": "Editorial layout design for the Northern Region Youth Magazine.",
-      "deliverables": [
-        "Layout",
-        "Print"
       ],
       "videos": []
     }
