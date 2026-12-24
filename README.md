@@ -6,7 +6,7 @@ identity, logo design, editorial layout, and social campaigns.
 Vanilla HTML / CSS / JS. No frameworks, no build step, no npm.
 All content (personal info, theme, projects) lives in `content.js`.
 
-**Live:** https://solution-abiola.netlify.app
+**Live:** https://solution-abiola.pages.dev
 
 ## Preview locally
 
