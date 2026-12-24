@@ -202,7 +202,7 @@ const PROJECTS = [
       "assets/images/Brand/Nomira/nomira-logo-suite.webp"
     ],
     "tags": ["Identity", "Fintech", "Logo"],
-    "featured": false,
+    "featured": true,
     "caseStudy": {
       "overview": "Brand identity for Nomira, a Nigerian fintech concept for people with irregular income — freelancers, remote workers and creators. \u201cIrregular income. Steady life.\u201d: every inflow auto-splits into Spend, Save, Tax and Business pots so good months top up lean ones. The identity is built on the Level Line — uneven income bars settling into one steady line — with a clean lowercase wordmark, marigold full-stop, and an aubergine, warm paper and marigold palette that avoids bank blue and crypto gradients.",
       "deliverables": ["Brand brief", "Logo suite", "App & card mockups", "Website", "Social launch kit", "Statement design", "Logo animation", "Style guide"],
