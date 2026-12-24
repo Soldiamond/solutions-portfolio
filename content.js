@@ -149,7 +149,13 @@ const PROJECTS = [
         "Cosmetics",
         "Logo"
       ],
-      "videos": []
+      "videos": [
+        {
+          "src": "assets/videos/rosee-logo-animation.mp4",
+          "poster": "assets/images/Brand/Roose Cosmetics/rosee-animation-poster.webp",
+          "caption": "Rosée logo animation — a dew drop blooms into the rose, and the script writes itself."
+        }
+      ]
     }
   },
   {
