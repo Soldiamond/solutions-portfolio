@@ -187,7 +187,13 @@ const PROJECTS = [
               "Signage",
               "Brochure"
           ],
-          "videos": []
+          "videos": [
+            {
+              "src": "assets/videos/halvern-logo-animation.mp4",
+              "poster": "assets/images/Brand/Halvern Court/halvern-animation-poster.webp",
+              "caption": "Halvern logo animation — arches rise, the h forms, and the tagline settles: Know what you're stepping into."
+            }
+          ]
       }
   },
   {
